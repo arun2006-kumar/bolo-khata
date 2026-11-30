@@ -1,0 +1,1 @@
+{"name":"bolo-khata","version":"1.0.0","description":"Voice-first udhaar ledger for kirana shops","scripts":{"start":"node server.js"},"license":"MIT"}
